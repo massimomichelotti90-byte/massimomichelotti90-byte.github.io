@@ -45,6 +45,10 @@ a {
   text-decoration: none;
 }
 
+.link-bold {
+  font-weight: bold;
+}
+
 button {
   font: inherit;
 }
@@ -916,7 +920,7 @@ button {
 }
 
 .cover {
-  height: clamp(220px, 44vw, 390px);
+  height: clamp(220px, 44vw, 210px);
   border-radius: 11px;
   overflow: hidden;
   background: #e4ebe1;

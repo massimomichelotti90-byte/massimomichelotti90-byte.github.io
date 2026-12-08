@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f5f1">
   <meta name="description" content="[BREVE DESCRIZIONE DELL’ARTICOLO]">
-  <title>[TITOLO ARTICOLO] — Il mio laboratorio</title>
+  <title>mangaonline — Il mio laboratorio</title>
   <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
@@ -20,38 +20,44 @@
   </header>
 
   <main class="wrap policy-wrap article">
-    <div class="eyebrow">[CATEGORIA · ARGOMENTO]</div>
-    <h1>[TITOLO ARTICOLO]</h1>
-    <p class="dek">[SOTTOTITOLO: riassumi in una frase il contenuto dell’articolo.]</p>
-    <div class="meta"><span>[TIPO DI PROGETTO]</span><span>[CATEGORIA]</span><span>[STATO: COMPLETATO / IN CORSO]</span></div>
+    <div class="eyebrow">Plugin · Manga</div>
+    <h1>mangaonline</h1>
+    <p class="dek">Plugin non ufficiale di KOreader per dispositivi Kindle</p>
+    <div class="meta"><span>plugin</span><span>manga</span><span>in corso</span></div>
 
     <!-- Facoltativo: sostituisci il percorso e il testo alternativo della copertina. -->
     <figure class="cover">
-      <img src="../assets/images/[IMMAGINE-COPERTINA].jpg" alt="[DESCRIZIONE DELL’IMMAGINE]">
-      <figcaption>[DIDASCALIA COPERTINA]</figcaption>
+      <img src="../assets/images/mangaonline-banner.webp" alt="mangaonline-banner">
     </figure>
 
     <div class="layout">
       <article class="prose">
-        <h2 id="idea">L’idea</h2>
-        <p>[Descrivi il problema, l’idea o il motivo per cui hai realizzato il progetto.]</p>
+        <h2 id="funzioni">Funzioni</h2>
+         <ul><li>Serie aggiornate, ricerca per titolo e apertura tramite link a una serie o a un capitolo.</li>
+         <li>Preferiti salvati sul dispositivo, con accesso all’ultimo capitolo aperto. KOReader conserva la posizione di lettura nel capitolo.</li>
+         <li>Download dei capitoli in CBZ e accesso offline da Capitoli scaricati.</li>
+         <li>Passaggio automatico al capitolo successivo dopo l’ultima pagina, con pulizia dei CBZ precedenti durante la lettura in sequenza.</li>
+         <li>Copertine della serie registrate come copertine personalizzate di KOReader. Bookshelf può mostrarle tramite Cover browser.</li></ul>
 
-        <h2 id="materiali">Materiali e strumenti</h2>
-        <p>[Elenca componenti, software e strumenti utilizzati. Rimuovi questa sezione se non serve.]</p>
+        <h2 id="installazione">Installazione</h2>
+        <ol>
+          <li>Scarica il file del plugin dalla pagina GitHub -> <a href="https://github.com/massimomichelotti90-byte/mangaonline/releases/latest" class="link-bold">Link download</a></li>
+          <li>Copia la cartella <b>mangaonline.koplugin</b> nella directory <b>plugins</b> della tua installazione di KOReader. Se aggiorni una versione precedente, sostituisci la cartella esistente.</li>
+          <li>Riavvia KOReader. Nel browser dei file, apri la scheda con l’icona a riquadri nella barra superiore. Durante la lettura, apri <b>Strumenti</b> → <b>mangaonline</b>.</li>
+        </ol>
 
-        <h2 id="realizzazione">Realizzazione</h2>
-        <p>[Racconta i passaggi principali, le scelte fatte e gli eventuali problemi incontrati.]</p>
+        <h2 id="copertine">Copertine</h2>
+        <p>Per i nuovi capitoli il plugin prova a scaricare automaticamente la copertina. Per un CBZ già scaricato tramite 
+          mangaonline, aprilo e usa <b>Strumenti</b> → <b>mangaonline</b> → <b>Scarica la copertina della serie</b>. Il CBZ e la numerazione delle
+          pagine restano intatti. La visualizzazione in Bookshelf dipende da Cover browser.</p>
 
         <!-- Galleria facoltativa: la lightbox si attiva automaticamente sulle immagini qui dentro. -->
         <div class="image-gallery">
           <figure>
-            <img src="../assets/images/[IMMAGINE-1].jpg" alt="[DESCRIZIONE IMMAGINE 1]">
-            <figcaption><strong>[TITOLO IMMAGINE 1]</strong>[DIDASCALIA IMMAGINE 1]</figcaption>
+            <img src="../assets/images/manga_copertina.JPG" alt="copertina">
+            <figcaption><strong>Copertina</strong>Esempio di copertina manga visualizzato dal plugin Bookshelf</figcaption>
           </figure>
-          <figure>
-            <img src="../assets/images/[IMMAGINE-2].jpg" alt="[DESCRIZIONE IMMAGINE 2]">
-            <figcaption><strong>[TITOLO IMMAGINE 2]</strong>[DIDASCALIA IMMAGINE 2]</figcaption>
-          </figure>
+          
         </div>
 
         <h2 id="risultato">Risultato</h2>
